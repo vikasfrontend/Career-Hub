@@ -94,7 +94,9 @@ function Dashboard() {
             </div>
             <h3>Aptitude Quiz</h3>
             <p>Test your skills and improve</p>
-            <button className="btn-yellow">Start Quiz</button>
+            <button className="btn-yellow" onClick={() => navigate("/quiz")}>
+              Start Quiz
+            </button>
           </div>
 
           <div className="quick-card">
